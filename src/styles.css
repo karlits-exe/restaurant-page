@@ -1,0 +1,119 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    /* Color Palette */
+    --bg-dark: oklch(0.1 0.085 20);
+    --bg: oklch(0.15 0.085 20);
+    --bg-light: oklch(0.2 0.085 20);
+    --text: oklch(0.96 0.1 20);
+    --text-muted: oklch(0.76 0.1 20);
+    --highlight: oklch(0.5 0.17 20);
+    --border: oklch(0.4 0.17 20);
+    --border-muted: oklch(0.3 0.17 20);
+    --primary: oklch(0.76 0.17 20);
+    --secondary: oklch(0.76 0.17 200);
+    --danger: oklch(0.7 0.17 30);
+    --warning: oklch(0.7 0.17 100);
+    --success: oklch(0.7 0.17 160);
+    --info: oklch(0.7 0.17 260);
+
+    /* Shadows */
+    --shadow-s: inset 0 1px 2px #ffffff30, /* top highlight */ 0 1px 2px #00000030,
+    /* dark shadow */ 0 2px 4px #00000015; /* soft shadow */
+  --shadow-m: inset 0 1px 2px #ffffff50, /* top highlight */ 0 2px 4px #00000030,
+    /* dark shadow */ 0 4px 8px #00000015; /* soft shadow */
+  --shadow-l: inset 0 1px 2px #ffffff70, /* top highlight */ 0 4px 6px #00000030,
+    /* dark shadow */ 0 6px 10px #00000015; /* soft shadow */
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--bg-dark);
+    color: var(--text);
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 10vh;
+    padding: 0 50px;
+    border-bottom: 1px solid var(--border-muted);
+    box-shadow: var(--shadow-s);
+}
+
+.logo{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    width: 50%;
+    gap: 30px;
+}
+nav{
+    width: 50%;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 30px;
+}
+
+nav > button{
+    background: none;
+    border: none;
+    color: var(--text);
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+
+.gouba{
+    width: 50px;
+    height: 50px;
+}
+
+#main-section{
+    min-height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* box-shadow: var(--shadow-l); */
+}
+
+#content {
+    display: flex;
+    justify-content: center;
+    /* border: 1px solid black; */
+    width: 100vw;
+}
+
+.hero{
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background-color: var(--bg-light);
+    box-shadow: var(--shadow-m);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 800px;
+    padding: 10px;
+
+}
+.hero-image{
+    height: 300px;
+    width: 500px;
+    /* border: 1px solid black; */
+}
+
+.hero-paragraph{
+    /* border: 1px solid black; */
+    width: 40%;
+}
+
+footer{
+    height: 10vh;
+    background-color: var(--bg-dark);
+    text-align: center;
+}

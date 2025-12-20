@@ -1,0 +1,64 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    /* Color Palette */
+    --bg-dark: oklch(0.1 0.085 20);
+    --bg: oklch(0.15 0.085 20);
+    --bg-light: oklch(0.2 0.085 20);
+    --text: oklch(0.96 0.1 20);
+    --text-muted: oklch(0.76 0.1 20);
+    --highlight: oklch(0.5 0.17 20);
+    --border: oklch(0.4 0.17 20);
+    --border-muted: oklch(0.3 0.17 20);
+    --primary: oklch(0.76 0.17 20);
+    --secondary: oklch(0.76 0.17 200);
+    --danger: oklch(0.7 0.17 30);
+    --warning: oklch(0.7 0.17 100);
+    --success: oklch(0.7 0.17 160);
+    --info: oklch(0.7 0.17 260);
+
+    /* Shadows */
+    --shadow-s: inset 0 1px 2px #ffffff30, /* top highlight */ 0 1px 2px #00000030,
+    /* dark shadow */ 0 2px 4px #00000015; /* soft shadow */
+  --shadow-m: inset 0 1px 2px #ffffff50, /* top highlight */ 0 2px 4px #00000030,
+    /* dark shadow */ 0 4px 8px #00000015; /* soft shadow */
+  --shadow-l: inset 0 1px 2px #ffffff70, /* top highlight */ 0 4px 6px #00000030,
+    /* dark shadow */ 0 6px 10px #00000015; /* soft shadow */
+}
+
+.menu{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid var(--border-muted);
+    width: 80vw;
+    height: 70vh;
+    border-radius: 10px;
+    gap: 30px;
+    background-color: var(--bg);
+    box-shadow: var(--shadow-s);
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 350px;
+    height: 350px;
+    border: 1px solid var(--border);
+    text-align: center;
+    background-color: var(--bg-light);
+    border-radius: 10px;
+    gap: 10px;
+    padding: 10px;
+    box-shadow: var(--shadow-m);
+}
+
+.card:hover{
+        box-shadow: var(--shadow-l);
+    }
